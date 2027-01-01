@@ -285,18 +285,6 @@
       "Although 4G/5G coverage jumped to 33.9% of Brazilian farmland, the remaining 66% gap forces large Cerrado estates and record 366.1M-tonne grain operations to pair private towers with LEO satellite backhaul to sustain real-time machinery telemetry, drone spraying, and digital EUDR logging.": "Embora a cobertura 4G/5G tenha subido para 33,9% das áreas agrícolas brasileiras, a lacuna restante de 66% obriga grandes fazendas do Cerrado e safras recordes de 366,1 milhões de toneladas de grãos a combinar torres privadas com backhaul satelital LEO para sustentar telemetria de máquinas, pulverização por drones e registros digitais EUDR.",
       "Direct-to-cell LEO satellite roaming and 700 MHz rural buildouts push connected farmland past 60% by 2028": "Roaming satelital LEO direct-to-cell e expansão rural em 700 MHz elevam a área agrícola conectada acima de 60% até 2028",
       "FUST telecommunications subsidies fail to expand terrestrial coverage in frontier Matopiba grain corridors": "Recursos do FUST não conseguem ampliar a cobertura terrestre nos corredores de grãos de fronteira do Matopiba",
-      "Previously equated record Plano Safra headline credit with lower farm risk; declining PSR rural insurance subsidies leave growers more exposed to El Niño shocks despite R$ 1.8T in four-year credit.": "Antes associava-se o volume recorde do Plano Safra a menor risco no campo; a queda nos subsídios do seguro rural (PSR) deixa produtores mais expostos a choques climáticos do El Niño apesar dos R$ 1,8 trilhão em quatro safras.",
-      "Previously assumed Brazil's bioinputs boom guaranteed high supplier margins; treated area rising 28% while revenue grew 15% confirms intensifying per-hectare price compression.": "Antes presumia-se que o avanço dos bioinsumos no Brasil garantia margens elevadas aos fornecedores; a área tratada crescendo 28% frente a 15% na receita confirma compressão de preço por hectare.",
-      "Previously viewed biologicals as limited to insecticides, fungicides, and inoculants; registering Brazil's first bioherbicide opens the 46.5% weed-control segment to biological competition.": "Antes via-se os biológicos restritos a inseticidas, fungicidas e inoculantes; o registro do primeiro bioherbicida no Brasil abre o segmento de controle de plantas daninhas (46,5%) à competição biológica.",
-      "Previously hoped EU downstream EUDR simplifications would ease upstream burdens; RTRS confirms Brazilian soy exporters still face full polygon geolocation and physical segregation from December 2026.": "Antes esperava-se que simplificações europeias no elo final aliviassem exigências na origem; a RTRS confirma que exportadores brasileiros de soja mantêm obrigação de geolocalização por polígono e segregação física a partir de dezembro de 2026.",
-      "Previously treated record harvests purely as export upside; a 366.1M-tonne crop strains static storage deficits and port corridors unless PCA warehouse and digital logistics scale.": "Antes tratavam-se safras recordes apenas como ganho exportador; uma colheita de 366,1 milhões de toneladas pressiona o déficit de armazenagem estática e os corredores portuários sem aceleração do PCA e logística digital.",
-      "Previously expected EUDR compliance to remain fragmented across private verifier apps; Embrapa Trace establishes an official, interoperable API passport linking TerraClass and ElegiAgro.": "Antes previa-se que a conformidade EUDR seguiria fragmentada em aplicativos privados; o Embrapa Trace estabelece um passaporte digital oficial via API interoperável integrando TerraClass e ElegiAgro.",
-      "Previously viewed biological pest control as an experimental add-on; 46M hectares treated in H1 2026 proves integrated chemical-plus-biological management is now standard in second-crop corn.": "Antes o controle biológico era tratado como complemento experimental; 46 milhões de hectares tratados no 1º semestre de 2026 comprovam que o manejo integrado químico-biológico já é padrão no milho safrinha.",
-      "Previously saw precision coffee management as a niche specialty practice; a 13.8% yield jump to 67.6M bags validates scalable precision agronomy while multiplying EUDR polygon-verification volume.": "Antes a cafeicultura de precisão parecia restrita a nichos especiais; o salto de 13,8% na produtividade para 67,6 milhões de sacas valida a agronomia de precisão em escala e multiplica o volume sob verificação EUDR.",
-      "Previously worried weather volatility would constrain SAF feedstock; a 705.2M-tonne sugarcane harvest secures ample bagasse and ethanol supply for E2G and Alcohol-to-Jet biorefineries.": "Antes temia-se que a volatilidade climática limitasse matéria-prima para SAF; a safra de 705,2 milhões de toneladas de cana garante bagaço e etanol abundantes para biorrefinarias de E2G e Alcohol-to-Jet.",
-      "Previously expected the 2024 Bioinputs Law to resolve regulatory ambiguity within 360 days; the prolonged unsigned decree leaves commercial and on-farm biofactories in extended legal limbo.": "Antes esperava-se que a Lei dos Bioinsumos de 2024 resolvesse a ambiguidade regulatória em 360 dias; o atraso prolongado do decreto mantém biofábricas comerciais e on-farm em limbo jurídico.",
-      "Previously assumed subsidized public RenovAgro lines would anchor regenerative farm capex; cutting RenovAgro to R$ 6.2B pushes producers toward earlier applications and private green CPR credit.": "Antes presumia-se que linhas públicas subsidiadas do RenovAgro sustentariam o investimento regenerativo; o corte do RenovAgro para R$ 6,2 bilhões empurra produtores para solicitações antecipadas e CPR verde privada.",
-      "Previously assumed terrestrial 4G/5G expansion alone would wire Brazilian precision ag; with 66% of farmland still uncovered, hybrid tower-plus-LEO-satellite connectivity is now the practical baseline.": "Antes supunha-se que a expansão terrestre 4G/5G bastaria para conectar a agricultura de precisão no Brasil; com 66% das fazendas sem sinal, a conectividade híbrida de torres e satélites LEO tornou-se o padrão prático.",
       "Additives work best when an animal gets them every day. Most Brazilian cattle graze, so feedlots and dairy come first.": "Aditivos funcionam melhor quando o animal os recebe todo dia. A maior parte do gado brasileiro vive no pasto, então confinamento e leite vêm primeiro.",
       "Changing a crop's own genes can speed up breeding for heat and drought, starting from the tropical seed banks Embrapa keeps.": "Mudar genes da própria planta pode acelerar o melhoramento para calor e seca, a partir dos bancos de sementes tropicais que a Embrapa mantém.",
       "European Union starts applying main EUDR deforestation-free obligations": "União Europeia começa a aplicar as principais obrigações antidesmatamento da EUDR",
@@ -333,7 +321,19 @@
       "Rede BioAS measures enzymatic soil biology through laboratory analysis. Real-time probes could add readings between samples, and Plataforma Saúde do Solo BR data could help test whether probe signals reflect soil health in tropical fields.": "A Rede BioAS mede a biologia enzimática do solo por análise laboratorial. Sondas em tempo real poderiam acrescentar leituras entre as amostragens, e os dados da Plataforma Saúde do Solo BR poderiam ajudar a testar se os sinais das sondas refletem a saúde do solo em lavouras tropicais.",
       "Corn ethanol expansion reshapes Mato Grosso grain demand as record 2025/26 harvest is expected": "Expansão do etanol de milho muda a demanda por grãos em Mato Grosso, com safra 2025/26 recorde prevista",
       "Expanding corn ethanol plants are boosting domestic grain demand and helping support prices in Mato Grosso. Corn ethanol is expected to keep gaining importance in the Central-West. The 2025/26 second-crop harvest was scheduled to run from June through September.": "A expansão das usinas de etanol de milho está elevando a demanda interna por grãos e ajudando a sustentar os preços em Mato Grosso. A expectativa é que o etanol de milho continue ganhando importância no Centro-Oeste. A colheita da segunda safra 2025/26 estava prevista para o período de junho a setembro.",
-      "Grain farms in Mato Grosso can sell corn to expanding ethanol plants, a source of domestic demand that is helping support prices while exports lag.": "Fazendas de grãos em Mato Grosso podem vender milho para usinas de etanol em expansão, uma fonte de demanda interna que ajuda a sustentar os preços enquanto as exportações estão atrasadas."
+      "Grain farms in Mato Grosso can sell corn to expanding ethanol plants, a source of domestic demand that is helping support prices while exports lag.": "Fazendas de grãos em Mato Grosso podem vender milho para usinas de etanol em expansão, uma fonte de demanda interna que ajuda a sustentar os preços enquanto as exportações estão atrasadas.",
+      "Embrapa Trace establishes an official, interoperable API passport linking TerraClass and ElegiAgro.": "O Embrapa Trace estabelece um passaporte digital oficial via API interoperável integrando TerraClass e ElegiAgro.",
+      "A 366.1M-tonne crop strains static storage deficits and port corridors unless PCA warehouse and digital logistics scale.": "Uma colheita de 366,1 milhões de toneladas pressiona o déficit de armazenagem estática e os corredores portuários sem aceleração do PCA e logística digital.",
+      "With 66% of farmland still uncovered, hybrid tower-plus-LEO-satellite connectivity is now the practical baseline.": "Com 66% das fazendas sem sinal, a conectividade híbrida de torres e satélites LEO tornou-se o padrão prático.",
+      "RTRS warns that Brazilian soy exporters still face geolocation of every plot and separate storage from 30 December 2026.": "A RTRS alerta que os exportadores brasileiros de soja ainda terão de geolocalizar cada área e segregar os grãos a partir de 30 de dezembro de 2026.",
+      "Registering Brazil's first bioherbicide opens the 46.5% weed-control segment to biological competition.": "O registro do primeiro bioherbicida no Brasil abre o segmento de controle de plantas daninhas (46,5%) à competição biológica.",
+      "Yields rose 13.8% with better management and good weather, and a larger harvest means more EUDR checks.": "A produtividade subiu 13,8% com melhor manejo e clima favorável, e uma safra maior significa mais verificações da EUDR.",
+      "Declining PSR rural insurance subsidies leave growers more exposed to El Niño shocks despite R$ 1.8T in four-year credit.": "A queda nos subsídios do seguro rural (PSR) deixa produtores mais expostos a choques climáticos do El Niño apesar dos R$ 1,8 trilhão em quatro safras.",
+      "Treated area rose 28% and revenue 15%, so the price per hectare fell.": "A área tratada subiu 28% e a receita 15%, portanto o preço por hectare caiu.",
+      "The prolonged unsigned decree leaves commercial and on-farm biofactories in extended legal limbo.": "O atraso prolongado do decreto mantém biofábricas comerciais e on-farm em limbo jurídico.",
+      "Farmers treated 46 million hectares with biological products in the first half of 2026, with bioinsecticides on second-crop corn in the lead.": "Os agricultores trataram 46 milhões de hectares com produtos biológicos no primeiro semestre de 2026, com bioinseticidas no milho safrinha à frente.",
+      "A 705.2M-tonne sugarcane harvest secures ample bagasse and ethanol supply for E2G and Alcohol-to-Jet biorefineries.": "A safra de 705,2 milhões de toneladas de cana garante bagaço e etanol abundantes para biorrefinarias de E2G e Alcohol-to-Jet.",
+      "Cutting RenovAgro to R$ 6.2B pushes producers toward earlier applications and private green CPR credit.": "O corte do RenovAgro para R$ 6,2 bilhões empurra produtores para solicitações antecipadas e CPR verde privada."
     }
   },
   "company_map": {
@@ -3851,7 +3851,7 @@
       "added_at": "2026-12-25"
     }
   ],
-  "built_at": "2026-12-30T23:06:11.142Z",
+  "built_at": "2026-12-31T09:54:05.434Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3879,7 +3879,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Prolonged delay in publishing the Bioinputs Law decree leaves commercial biofactories and on-farm multiplication units operating under interim legal uncertainty.",
-      "belief_delta": "Previously expected the 2024 Bioinputs Law to resolve regulatory ambiguity within 360 days; the prolonged unsigned decree leaves commercial and on-farm biofactories in extended legal limbo.",
+      "belief_delta": "The prolonged unsigned decree leaves commercial and on-farm biofactories in extended legal limbo.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3895,7 +3895,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "A smaller R$ 6.2B RenovAgro envelope forces farms and cooperatives to apply earlier for subsidized biofactory and low-carbon investment credit or tap private green finance.",
-      "belief_delta": "Previously assumed subsidized public RenovAgro lines would anchor regenerative farm capex; cutting RenovAgro to R$ 6.2B pushes producers toward earlier applications and private green CPR credit.",
+      "belief_delta": "Cutting RenovAgro to R$ 6.2B pushes producers toward earlier applications and private green CPR credit.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3971,7 +3971,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "With 66% of farmland still outside 4G/5G reach, large farms must combine terrestrial towers with LEO satellite backhaul to run real-time telemetry and autonomous fleets.",
-      "belief_delta": "Previously assumed terrestrial 4G/5G expansion alone would wire Brazilian precision ag; with 66% of farmland still uncovered, hybrid tower-plus-LEO-satellite connectivity is now the practical baseline.",
+      "belief_delta": "With 66% of farmland still uncovered, hybrid tower-plus-LEO-satellite connectivity is now the practical baseline.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4161,7 +4161,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Treated area outpacing revenue (+28% vs +15%) signals margin compression per hectare, favoring bioinput producers with industrial fermentation scale and formulation stability.",
-      "belief_delta": "Previously assumed Brazil's bioinputs boom guaranteed high supplier margins; treated area rising 28% while revenue grew 15% confirms intensifying per-hectare price compression.",
+      "belief_delta": "Treated area rose 28% and revenue 15%, so the price per hectare fell.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4193,7 +4193,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Another record 366.1M-tonne grain crop intensifies Brazil's static storage deficit and export-corridor congestion unless digital logistics and PCA warehouse investments accelerate.",
-      "belief_delta": "Previously treated record harvests purely as export upside; a 366.1M-tonne crop strains static storage deficits and port corridors unless PCA warehouse and digital logistics scale.",
+      "belief_delta": "A 366.1M-tonne crop strains static storage deficits and port corridors unless PCA warehouse and digital logistics scale.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4210,7 +4210,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Record 67.6M-bag coffee output validates precision crop management while raising EUDR polygon-traceability volume for European coffee buyers.",
-      "belief_delta": "Previously saw precision coffee management as a niche specialty practice; a 13.8% yield jump to 67.6M bags validates scalable precision agronomy while multiplying EUDR polygon-verification volume.",
+      "belief_delta": "Yields rose 13.8% with better management and good weather, and a larger harvest means more EUDR checks.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4227,7 +4227,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A 705.2M-tonne sugarcane harvest secures abundant bagasse and cane feedstock for Brazil's expanding E2G ethanol and SAF biorefinery pipeline.",
-      "belief_delta": "Previously worried weather volatility would constrain SAF feedstock; a 705.2M-tonne sugarcane harvest secures ample bagasse and ethanol supply for E2G and Alcohol-to-Jet biorefineries.",
+      "belief_delta": "A 705.2M-tonne sugarcane harvest secures ample bagasse and ethanol supply for E2G and Alcohol-to-Jet biorefineries.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4244,7 +4244,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "46M hectares treated in H1 2026 confirms that integrated chemical-plus-biological pest management is now standard across Brazil's second-crop corn belt.",
-      "belief_delta": "Previously viewed biological pest control as an experimental add-on; 46M hectares treated in H1 2026 proves integrated chemical-plus-biological management is now standard in second-crop corn.",
+      "belief_delta": "Farmers treated 46 million hectares with biological products in the first half of 2026, with bioinsecticides on second-crop corn in the lead.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4294,7 +4294,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Embrapa Trace provides an official, interoperable API digital passport uniting TerraClass and ElegiAgro to defend soy, coffee, and beef market access under EUDR.",
-      "belief_delta": "Previously expected EUDR compliance to remain fragmented across private verifier apps; Embrapa Trace establishes an official, interoperable API passport linking TerraClass and ElegiAgro.",
+      "belief_delta": "Embrapa Trace establishes an official, interoperable API passport linking TerraClass and ElegiAgro.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4344,7 +4344,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Registering Brazil's first bioherbicide unlocks biological competition in weed control—the single largest segment (46.5%) of Brazilian crop protection.",
-      "belief_delta": "Previously viewed biologicals as limited to insecticides, fungicides, and inoculants; registering Brazil's first bioherbicide opens the 46.5% weed-control segment to biological competition.",
+      "belief_delta": "Registering Brazil's first bioherbicide opens the 46.5% weed-control segment to biological competition.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4377,7 +4377,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Commercial farms have R$ 525.1B programmed under Plano Safra 2026/2027 for working capital, marketing and investment, including storage, irrigation, technology and machinery.",
-      "belief_delta": "Previously equated record Plano Safra headline credit with lower farm risk; declining PSR rural insurance subsidies leave growers more exposed to El Niño shocks despite R$ 1.8T in four-year credit.",
+      "belief_delta": "Declining PSR rural insurance subsidies leave growers more exposed to El Niño shocks despite R$ 1.8T in four-year credit.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4410,7 +4410,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Even after EU downstream simplifications, physical soy segregation and farm-polygon geolocation remain binding compliance gates for Brazilian exporters from December 2026.",
-      "belief_delta": "Previously hoped EU downstream EUDR simplifications would ease upstream burdens; RTRS confirms Brazilian soy exporters still face full polygon geolocation and physical segregation from December 2026.",
+      "belief_delta": "RTRS warns that Brazilian soy exporters still face geolocation of every plot and separate storage from 30 December 2026.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4423,7 +4423,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:brazil-foodtech",
-    "checked_at": "2026-12-30T23:06:11.087Z",
+    "checked_at": "2026-12-31T09:54:05.367Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4578,6 +4578,8 @@
         "caption": "Each block's hash links to the one before, so tampering with an old record shows."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 19% of U.S. adult population.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Transactions are grouped into blocks, and each block carries a hash, a digital fingerprint, of the one before it. Independent computers each keep a copy and follow a consensus protocol to agree which block comes next. Smart contracts, programs stored on the ledger, apply set rules automatically.",
         "A blockchain lets parties who do not fully trust each other keep one record, where altering an old entry shows. The design forces a trade-off: spreading control over many independent computers limits how many transactions the network can process."
       ],
@@ -4774,6 +4776,7 @@
         "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
         "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
         "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
       ],
@@ -4868,6 +4871,8 @@
         "caption": "Treatment can start early and be targeted, which reduces agrochemical use."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Cameras on tractors, drones or greenhouse robots photograph the crop, sometimes in several bands of light. Neural networks detect and outline plants in each image, separating crops from weeds and marking signs of disease, pests or nutrient stress. On a sprayer, the result can direct herbicide at the weeds alone.",
         "The job is to replace manual scouting and to start treatment early and only where needed, instead of across a whole field. Changing light, dust and leaves that hide one another make the images hard to read reliably."
       ],
@@ -4883,23 +4888,13 @@
           }
         },
         {
-          "level": 2,
-          "reached_on": "2011-11-24",
-          "event": "The Institute for Information Industry filed a patent application (priority date) describing a method and system for recognising plant diseases. The page reports no test results or accuracy data.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US8781174",
-            "title": "US8781174B2 - Method and system for recognizing plant diseases and recording medium"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 leaf images and reached 99.35% accuracy on 26 diseases in 14 crop species.",
-          "confidence": "medium",
+          "reached_on": "1986",
+          "event": "Guyer and colleagues used a machine vision system to identify young corn, soybean, tomato and weed plants grown in containers and imaged from above in a laboratory.",
+          "confidence": "high",
           "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+            "url": "https://elibrary.asabe.org/abstract.asp?JID=3&AID=30344&CID=t1986&v=29&i=6&T=1",
+            "title": "Machine Vision and Image Processing for Plant Identification"
           }
         },
         {
@@ -4974,6 +4969,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -5060,6 +5057,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -5136,6 +5135,9 @@
         "caption": "Automated tracking and manoeuvre planning take on work that manual coordination cannot handle across thousands of satellites."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Dependencies.",
         "Radar and optical tracking from the ground follow satellites, spent rocket stages and fragments to determine their orbits. When the calculated probability of a collision exceeds a safety threshold, software plans an evasive maneuver. The satellite then changes course, in some systems without human intervention.",
         "The job is to protect fleets too large for manual coordination and to prevent Kessler syndrome, a self-sustaining cascade of collisions. Deorbiting at end of life keeps retired satellites from adding debris. Avoidance works only against objects that tracking has detected."
       ],
@@ -5212,6 +5214,8 @@
         "caption": "Coverage stays continuous on the move, so operators can manage fleets and monitor equipment in real time."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 48% of global active commercial aviation fleet.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "An antenna on the vessel or aircraft connects to satellites in low, medium or geostationary orbit. Aircraft can also use ground stations, and ships can fall back on cellular networks. The system switches between these links according to availability, delay and bandwidth, while electronically steered antennas hold the connection on the move.",
         "Crews and operators use the link to manage fleets, monitor equipment and serve passengers, instead of waiting for information until port or landing. Signals through geostationary satellites travel a long way, which adds a noticeable delay."
       ],
@@ -5348,6 +5352,8 @@
         "caption": "Mountain refuges, expedition cruises and safari camps can get online without extensive ground cabling."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage: 9,000,000 customers.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Satellites in low, medium or geostationary orbit relay signals between users and ground stations. Users connect through dedicated terminals, such as flat antennas that steer their beam electronically, or in some systems directly from a phone. Low-orbit constellations hand each connection from one satellite to the next, and laser links can pass data between satellites.",
         "Such networks are meant for remote homes, ships, aircraft and emergency responders, without laying cable to each place. A low orbit shortens the signal path and cuts delay, but continuous global coverage from there takes hundreds or thousands of satellites."
       ],
@@ -5524,8 +5530,10 @@
         "caption": "Drain water and plant transpiration return to one sump, so very little water leaves the building."
       },
       "description": [
-        "Plants sit in stacked, sometimes moving, trays under LED lamps tuned to specific wavelengths, while sensors control the growing conditions. Drain water and moisture given off by the leaves collect in a sump and return to the roots. A digester breaks down crop residues without oxygen into biogas, which supplies energy to the farm.",
-        "Such farms grow food year-round in cities and places short of arable land, using far less water than field farming. Lamps replace sunlight, so lighting and climate control need much energy, and crop waste supplies only part of it."
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
+        "In a circular vertical farm, plants sit in stacked trays under LED lamps tuned to specific wavelengths, while sensors control the growing conditions. Drain water carrying unused nutrients, along with moisture recovered from the air, returns to the roots. A digester breaks down crop residues without oxygen into biogas, which helps power the farm.",
+        "The aim is to grow food year-round in cities or where arable land is scarce, with far less water than field farming. Because lamps replace sunlight, lighting and climate control need much energy, and crop waste can supply only part of it."
       ],
       "history": [
         {
@@ -5625,6 +5633,8 @@
     "tech:agricultural-drone-spraying-and-sensing-422e445f-758a-48f0-a3c0-ea38e8f6480c": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Barriers, Adoption, Dependencies.",
         "A spraying drone carries a tank and nozzles below one or more rotors, and treats a whole field or only patches of weeds. A sensing drone carries cameras, some of which record bands of light beyond normal color. Software turns these images into maps of weeds, crop disease or expected yield, which can guide where to spray.",
         "The aircraft treat and inspect crops from the air without a pilot on board, and spraying only the weed patches can save herbicide. Payload limits tank size, so a large field takes many flights. Rotor airflow, flight height, speed and wind can also carry spray off target."
       ],
@@ -5701,6 +5711,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -5777,6 +5789,8 @@
         "caption": "It can adapt to new defect types without explicit reprogramming, and it records where defects occur."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Cameras with dedicated lighting photograph items on production lines, at packing stations or in warehouses. A neural network, trained on labeled images of good and faulty products, judges each picture as the item passes. It learns to separate acceptable variation from real flaws, so nobody has to write a rule for every defect type.",
         "Such inspection is meant to check every item rather than a sample. Its records show where and how often defects occur, which helps trace their causes and spot a process that is starting to drift."
       ],
@@ -5843,6 +5857,8 @@
         "caption": "Latency falls from over 600 ms in geostationary systems to as low as 20 to 40 ms, including for remote and mobile users."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "Hundreds or thousands of small satellites share the work of covering the ground. In broadband fleets, they relay data between user terminals and ground stations. Laser links can pass data directly from satellite to satellite, forming a mesh that needs fewer ground stations.",
         "Flying low shortens the signal path, so delay is far lower than with satellites in geostationary orbit. That serves remote areas, ships and aircraft where fiber or cellular networks do not reach. Adding satellites has a limit: in crowded fleets, signals can interfere with one another and degrade communication."
       ],
@@ -5989,6 +6005,8 @@
         "caption": "Digital verification opens carbon markets to farmers, though carbon below ground is still hard to measure accurately."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 10.5% of U.S. cropland area.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "Plants turn sunlight and carbon dioxide into carbohydrates and pass some to soil microbes through their roots and dead material. Microbial carbon, fungal threads and roots then bind soil particles into small clumps. Organic matter enclosed in these clumps is harder for microbes to reach, so it decomposes more slowly.",
         "The aim is to store carbon, support biodiversity and reduce spending on farm inputs, instead of drawing down the soil year after year. Stored carbon is fragile: a single tillage pass can trigger microbial activity that releases it again."
       ],
@@ -6105,6 +6123,8 @@
         "caption": "It can adapt to new defect types without explicit reprogramming, and it records where defects occur."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Cameras with dedicated lighting photograph items on production lines, at packing stations or in warehouses. A neural network, trained on labeled images of good and faulty products, judges each picture as the item passes. It learns to separate acceptable variation from real flaws, so nobody has to write a rule for every defect type.",
         "Such inspection is meant to check every item rather than a sample. Its records show where and how often defects occur, which helps trace their causes and spot a process that is starting to drift."
       ],
@@ -6171,6 +6191,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6249,51 +6271,189 @@
         }
       ]
     },
-    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
-      "level": 9,
+    "tech:soil-health-sensors-microbiome-monitors-5ef5cd9d-35b6-41e5-ad47-bb9bf28efae5": {
+      "level": 5,
+      "explainer": "soil-health-sensors-microbiome-monitors",
+      "explainer_text": {
+        "headline": "A probe among the roots reads living soil where it is, not only in a seasonal lab test.",
+        "caption": "Growers can adjust cover crops, nutrient application or grazing rotations based on live soil biology."
+      },
       "description": [
-        "An inoculant delivers a selected strain of rhizobia in peat, liquid or freeze-dried form, usually on the seed at sowing. The bacteria settle in nodules on the legume's roots. There they convert nitrogen from the air into compounds the plant can use, and the plant feeds them in return.",
-        "Inoculation can replace much of the mineral nitrogen fertilizer a legume crop would otherwise need. Its limit is the partnership itself: each strain must match its legume, and cereals such as maize and wheat do not form these nodules."
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "Soil health sensors use electrochemical probes, tiny fluid-handling cartridges or chip-sized DNA sequencers in the root zone. They record signals such as microbial activity, nitrogen release, carbon flow, moisture and salinity. Wireless gateways send the readings to software that helps interpret them.",
+        "Growers use the readings to adjust cover crops, fertilizer or grazing as the soil changes, instead of relying on seasonal lab tests. The limit is calibration: soils differ in texture and type, so a sensor tuned on one may misread another."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1838",
-          "event": "Boussingault's 1837-1838 experiments led to the suggestion that legumes may take nitrogen from the atmosphere.",
-          "confidence": "low",
+          "reached_on": "1897",
+          "event": "Whitney and Means of the US Department of Agriculture published a bulletin on an electrical method of determining the soluble salt content of soils, the principle behind in-soil salinity probes.",
+          "confidence": "medium",
           "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5225935",
-            "title": null
+            "url": "https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/some-investigations-on-the-electrical-method-of-soil-moisture-determination/88B823F9790EABECFCFDEF88BB221E67",
+            "title": "Some investigations on the electrical method of soil moisture determination (reference list)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1985-10-08",
+          "event": "US patent 4,545,396 described sensors buried in the root zone that a computer reads for soil moisture and fertilizer levels to control irrigation and fertilizing. The patent reports no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4545396",
+            "title": "US4545396A - System for optimum irrigating and fertilizing"
           }
         },
         {
           "level": 3,
-          "reached_on": "1886-09-20",
-          "event": "Hellriegel reported experiments showing that legumes with root nodules, induced by a soil microbe, take nitrogen from the air. Nodules formed in unsterilized soil and not in sterilized soil.",
+          "reached_on": "1995",
+          "event": "Wander, Shuman and Pitts tested coated-wire nitrate electrodes placed directly in soil and found a linear response to nitrate.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65df60470f3e94b9e5d7d8f9",
+            "title": "Monitoring nitrate in soils with coated wire ion specific electrodes"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2017",
+          "event": "Smolka and colleagues reported a portable soil nutrient sensor built around a microfluidic capillary electrophoresis chip, tested on calibration solutions and soil extracts.",
           "confidence": "high",
           "source": {
-            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
-            "title": "Hermann Hellriegel - Scientist of the Day"
+            "url": "https://agris.fao.org/search/en/records/65df0e1d0f3e94b9e5d47db7",
+            "title": "A mobile lab-on-a-chip device for on-site soil nutrient analysis"
           }
         },
         {
           "level": 5,
-          "reached_on": "1887",
-          "event": "Salfeld tested inoculation with soil from legume fields on reclaimed peat and sandy land, with lupins, serradella, clover and beans, at the Bremen Moor Culture Experiment Station.",
+          "reached_on": "2018",
+          "event": "Field validation of soil nitrate ion-selective electrode sensors alongside soil moisture probes in forage maize over 3-4 months at Henfaes research farm, Wales; a LoRaWAN IoT node followed in 2021.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.scielo.br/j/aesalq/a/hVBGPYPwrxDNNs6dd8bTRqt/?format=html&lang=pt&ilang=en",
-            "title": null
+            "url": "https://www.mdpi.com/1424-8220/22/23/9100/html",
+            "title": "LoRaWAN-connected soil nitrate and moisture IoT sensing (Sensors 22(23):9100)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Air & soil sensors are generally available around 2015",
+          "verdict": "hit",
+          "about": {
+            "title": "Air & soil sensors",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-034"
+        }
+      ]
+    },
+    "tech:no-till-farming-71cd0b31-6a0e-4146-b67f-e612f50f79d1": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and it is the standard choice: 61% of area under annual crops in Brazil.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A no-till seeder opens a narrow slot, places seed and fertilizer, and leaves the rest of the soil undisturbed. Residues stay on top as a cover that reduces erosion, lets more water soak in and holds nutrients. Conservation agriculture pairs this method with permanent soil cover and crop rotation or diversification.",
+        "Farmers use it to protect soil and water while growing crops without the disturbance of plowing. Giving up the plow can make weeds harder to control, especially when fields lack crop rotation and lasting cover."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1944",
+          "event": "Purdue University began the first experiments planting row crops in uncultivated soil.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
+            "title": "Getting Seeds in the Ground: Urgent Business"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1961",
+          "event": "Kentucky farmers, including Harry Young, toured the working no-till plots at the University of Illinois Dixon Springs center and learned the method there.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mgcafe.uky.edu/article/no-tillage-agriculture-legacy-born-kentucky",
+            "title": "No-tillage agriculture: A legacy born in Kentucky"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1962",
+          "event": "Farmer Harry Young Jr. no-tilled about 0.7 acre of corn on the family farm near Herndon, Kentucky, with a home-built planter.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2019/02/15/till-pioneer-modern-day-high-tech",
+            "title": "A Family Tradition"
           }
         },
         {
           "level": 8,
-          "reached_on": "1896-02",
-          "event": "Nitragin, Nobbe and Hiltner's pure-culture legume inoculant, was commercialized by February 1896. Farbwerke Meister Lucius & Brüning of Höchst made it and sold it in bottles.",
+          "reached_on": "1966",
+          "event": "Allis-Chalmers released its two-row No-Til planter, described as the first commercially available and successful no-till planter.",
           "confidence": "high",
           "source": {
-            "url": "https://www.soyinfocenter.com/books/210",
-            "title": "History of Research on Nitrogen Fixation in Soybeans (1887-2018)"
+            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
+            "title": "Getting Seeds in the Ground: Urgent Business"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1999",
+          "event": "No-till was in routine use worldwide, on about 45 million hectares in 1999.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/No-till_farming",
+            "title": "No-till farming"
+          }
+        }
+      ]
+    },
+    "tech:genomic-microbial-design-platforms-1bc3f06f-a802-4458-8ed1-b637c74a348d": {
+      "level": 5,
+      "explainer": "genomic-microbial-design-platforms",
+      "explainer_text": {
+        "headline": "A model screens genetic designs for off-target effects before robots test them in the lab.",
+        "caption": "Teams can rank constructs on the computer before they start costly greenhouse experiments."
+      },
+      "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "A design platform feeds genetic and other biological data into AI models, which simulate chemical pathways inside cells and propose genetic changes. For gene editing, the software designs the CRISPR guide sequences that direct each cut and predicts unintended effects elsewhere in the genome. Robots can then test the chosen designs in the lab.",
+        "The aim is crops that better withstand drought or hold more nutrients, and microbes that supply nitrogen from the air. Ranking designs on a computer narrows the choice before costly greenhouse experiments begin."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2003",
+          "event": "Keygene proposes 'Breeding by Design': a software- and marker-driven concept to design superior crop genotypes by controlling allelic variation at all agronomic genes; presented as a concept, not tested.",
+          "confidence": "low",
+          "source": {
+            "url": "https://seedquest.com/News/releases/2003/october/6846.htm",
+            "title": "Keygene: Breeding by Design"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2018-02-20",
+          "event": "Model-guided design of synthetic bacterial communities: plant-bacterium binary assays and a neural-network-based predictive model designed consortia that predictably changed plant phosphate phenotypes in lab experiments.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2003962",
+            "title": "Design of synthetic bacterial communities for predictable plant phenotypes"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-04-06",
+          "event": "CAPE system combines a computational promoter key-region estimating model with multiplex Cas12a editing; model-guided OsD18 promoter-edited rice lines tested in field trials match Green Revolution yield and antilodging traits.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://europepmc.org/article/MED/37024659",
+            "title": "An efficient CRISPR-Cas12a promoter editing system for crop improvement (Europe PMC record)"
           }
         }
       ]
@@ -6306,6 +6466,8 @@
         "caption": "Lenders can find exposed assets, such as mortgages facing sea-level rise or borrowers facing carbon tax liabilities."
       },
       "description": [
+        "It works in real use, and it is in mainstream use: 40% of significant Eurozone banks supervised by the ECB.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A climate risk engine locates each asset and compares it with hazard maps and locally detailed climate models for floods, wildfires and heat. It also applies scenarios for carbon pricing and technology change, using company emissions data. The results include property damage estimates, adjusted credit spreads and the value at risk in a portfolio.",
         "Banks, insurers and asset managers can use these estimates to find exposed holdings, such as mortgages on coasts threatened by rising seas. The built-in limit is deep uncertainty: rare, extreme events decades ahead cannot be predicted precisely."
       ],
@@ -6382,123 +6544,298 @@
         }
       ]
     },
-    "tech:genomic-microbial-design-platforms-1bc3f06f-a802-4458-8ed1-b637c74a348d": {
-      "level": 5,
-      "explainer": "genomic-microbial-design-platforms",
+    "tech:blockchain-provenance-ledgers-122a8aa3-1e6f-41f2-82f9-c5bb6c0a6aaa": {
+      "level": 8,
+      "explainer": "blockchain-provenance-ledgers",
       "explainer_text": {
-        "headline": "A model screens genetic designs for off-target effects before robots test them in the lab.",
-        "caption": "Teams can rank constructs on the computer before they start costly greenhouse experiments."
+        "headline": "Each record carries a cryptographic fingerprint of the one before it, so a later edit shows.",
+        "caption": "The parties sharing the ledger can check a product's history, though the data still has to be captured accurately in the first place."
       },
       "description": [
-        "A design platform feeds genetic and other biological data into AI models, which simulate chemical pathways inside cells and propose genetic changes. For gene editing, the software designs the CRISPR guide sequences that direct each cut and predicts unintended effects elsewhere in the genome. Robots can then test the chosen designs in the lab.",
-        "The aim is crops that better withstand drought or hold more nutrients, and microbes that supply nitrogen from the air. Ranking designs on a computer narrows the choice before costly greenhouse experiments begin."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2003",
-          "event": "Keygene proposes 'Breeding by Design': a software- and marker-driven concept to design superior crop genotypes by controlling allelic variation at all agronomic genes; presented as a concept, not tested.",
-          "confidence": "low",
-          "source": {
-            "url": "https://seedquest.com/News/releases/2003/october/6846.htm",
-            "title": "Keygene: Breeding by Design"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2018-02-20",
-          "event": "Model-guided design of synthetic bacterial communities: plant-bacterium binary assays and a neural-network-based predictive model designed consortia that predictably changed plant phosphate phenotypes in lab experiments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2003962",
-            "title": "Design of synthetic bacterial communities for predictable plant phenotypes"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2023-04-06",
-          "event": "CAPE system combines a computational promoter key-region estimating model with multiplex Cas12a editing; model-guided OsD18 promoter-edited rice lines tested in field trials match Green Revolution yield and antilodging traits.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://europepmc.org/article/MED/37024659",
-            "title": "An efficient CRISPR-Cas12a promoter editing system for crop improvement (Europe PMC record)"
-          }
-        }
-      ]
-    },
-    "tech:soil-health-sensors-microbiome-monitors-5ef5cd9d-35b6-41e5-ad47-bb9bf28efae5": {
-      "level": 5,
-      "explainer": "soil-health-sensors-microbiome-monitors",
-      "explainer_text": {
-        "headline": "A probe among the roots reads living soil where it is, not only in a seasonal lab test.",
-        "caption": "Growers can adjust cover crops, nutrient application or grazing rotations based on live soil biology."
-      },
-      "description": [
-        "Soil health sensors use electrochemical probes, tiny fluid-handling cartridges or chip-sized DNA sequencers in the root zone. They record signals such as microbial activity, nitrogen release, carbon flow, moisture and salinity. Wireless gateways send the readings to software that helps interpret them.",
-        "Growers use the readings to adjust cover crops, fertilizer or grazing as the soil changes, instead of relying on seasonal lab tests. The limit is calibration: soils differ in texture and type, so a sensor tuned on one may misread another."
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Each product gets a unique digital identifier that links to entries in a blockchain ledger shared by several parties. Its movements and changes in condition are added as records. Each record carries a cryptographic fingerprint of the one before it, so a later edit shows.",
+        "The ledger lets those parties check a product's origin and chain of custody without relying on an intermediary, which helps expose counterfeits and fraud. Its limit is the point of entry: protecting a record from later edits does not show that it was accurate when captured."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1897",
-          "event": "Whitney and Means of the US Department of Agriculture published a bulletin on an electrical method of determining the soluble salt content of soils, the principle behind in-soil salinity probes.",
+          "reached_on": "2012-03-27",
+          "event": "Yoni Assia proposed 'colored bitcoin': marking bitcoins on the blockchain to represent and track external assets. Rosenfeld's white paper followed on 2012-12-04.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/some-investigations-on-the-electrical-method-of-soil-moisture-determination/88B823F9790EABECFCFDEF88BB221E67",
-            "title": "Some investigations on the electrical method of soil moisture determination (reference list)"
+            "url": "https://en.wikipedia.org/wiki/Colored_Coins",
+            "title": "Colored Coins"
           }
         },
         {
           "level": 2,
-          "reached_on": "1985-10-08",
-          "event": "US patent 4,545,396 described sensors buried in the root zone that a computer reads for soil moisture and fertilizer levels to control irrigation and fertilizing. The patent reports no experiment.",
+          "reached_on": "2014-12-08",
+          "event": "Filing Cabinet LLC filed a patent application (inventor Patrick Feeney) on verifying goods by blockchain: a code on each product holds an address, transactions to it record custody transfers, and a scan checks authenticity.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US4545396",
-            "title": "US4545396A - System for optimum irrigating and fertilizing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995",
-          "event": "Wander, Shuman and Pitts tested coated-wire nitrate electrodes placed directly in soil and found a linear response to nitrate.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65df60470f3e94b9e5d7d8f9",
-            "title": "Monitoring nitrate in soils with coated wire ion specific electrodes"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017",
-          "event": "Smolka and colleagues reported a portable soil nutrient sensor built around a microfluidic capillary electrophoresis chip, tested on calibration solutions and soil extracts.",
-          "confidence": "high",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65df0e1d0f3e94b9e5d47db7",
-            "title": "A mobile lab-on-a-chip device for on-site soil nutrient analysis"
+            "url": "https://patents.google.com/patent/US20160098723A1/en",
+            "title": "US20160098723A1 - System and method for block-chain verification of goods"
           }
         },
         {
           "level": 5,
-          "reached_on": "2018",
-          "event": "Field validation of soil nitrate ion-selective electrode sensors alongside soil moisture probes in forage maize over 3-4 months at Henfaes research farm, Wales; a LoRaWAN IoT node followed in 2021.",
+          "reached_on": "2015-03-13",
+          "event": "Block Verify, a London startup with a blockchain anti-counterfeiting system, was reported to be testing it in pilot programmes with a Swiss pharmaceutical company with a UK presence and a London beauty company.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.mdpi.com/1424-8220/22/23/9100/html",
-            "title": "LoRaWAN-connected soil nitrate and moisture IoT sensing (Sensors 22(23):9100)"
+            "url": "https://cointelegraph.com/news/block-verify-uses-blockchains-to-end-counterfeiting-and-make-world-more-honest",
+            "title": "Block Verify Uses Blockchains to End Counterfeiting and 'Make World More Honest'"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-06",
+          "event": "Everledger had about 280,000 diamonds digitized and embedded in a blockchain, with 850,000 more in process, four London insurers signed up and the major certificate houses joined.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/2015/06/29/everledger/amp/",
+            "title": "Everledger Is Using Blockchain To Combat Fraud, Starting With Diamonds"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10-08",
+          "event": "IBM made IBM Food Trust, a Hyperledger Fabric blockchain food traceability network, generally available as a commercial service after about 18 months of testing, with paid SaaS modules and Carrefour joining.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.supplychaindive.com/news/IBM-Food-Trust-SaaS-available-Carrefour/539065",
+            "title": "IBM Food Trust SaaS available, Carrefour joins"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
+          "verdict": "faded",
+          "about": {
+            "title": "Improved Food Provenance Validation",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
+        }
+      ]
+    },
+    "tech:methane-reducing-feed-additives-d858fc85-961f-46bb-b762-d45f2d0ef0b1": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Microbes in the rumen, the first stomach, produce methane as they break down feed, and the animal releases it mostly by burping. The additives go into the ration and interfere with this process. One compound, 3-nitrooxypropanol, blocks an enzyme that forms methane. Red seaweed of the genus Asparagopsis, which contains bromoform, offers another route.",
+        "These additives aim to cut a major source of farm greenhouse gas without shrinking the herd. Because they work through feed, grazing animals are harder to dose than animals given a prepared ration."
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "A food supplement that significantly reduces the amount of methane that cattle belch is now available in dozens of countries.",
+          "verdict": "miss",
+          "about": {
+            "title": "Cattle burping remedies",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2025-004"
+        }
+      ]
+    },
+    "tech:photosynthesis-optimization-ai-3f7cd31e-f2fe-4608-9741-ad77c9e09330": {
+      "level": 3,
+      "explainer": "photosynthesis-optimization-ai",
+      "explainer_text": {
+        "headline": "AI redesigns plant enzymes so that crops can turn more sunlight into biomass.",
+        "caption": "Models screen mutations for stability before lab testing, with early promise in tobacco and higher crop yields still the goal."
+      },
+      "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "Protein folding models, graph neural networks and quantum chemistry solvers screen possible mutations in enzymes such as Rubisco, which captures carbon dioxide during photosynthesis. The models predict which variants stay stable and work better. Researchers then build the chosen designs and test them in the lab or in plants.",
+        "The aim is crops that grow more on the same farmland, by searching far more variants than lab work alone can test. Its limit lies in how mutations interact: changes that help on their own often fail when combined, and models predict such combinations poorly."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2007-10",
+          "event": "Illinois team (Zhu, de Sturler, Long) ran an evolutionary algorithm on a dynamic model of C3 carbon metabolism. Moving enzyme investment to more Rubisco, SBPase and aldolase raised the simulated photosynthetic rate. Simulation only.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2048738",
+            "title": "Optimizing the distribution of resources between enzymes of carbon metabolism can dramatically increase photosynthetic rate: a numerical simulation using an evolutionary algorithm"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2022-09",
+          "event": "Newcastle University team published Gaussian process models that predict plant Rubisco kinetics from RbcL sequence. They proposed the tool to screen Rubisco species for crop engineering. Computational only, no redesigned enzyme.",
+          "confidence": "medium",
+          "source": {
+            "url": "http://www.ncl.ac.uk/nes/news/news-items/machine-learning/",
+            "title": "Machine learning (Newcastle University School of Natural and Environmental Sciences news)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2025-10-24",
+          "event": "Evozyne (Chicago) and Lancaster University published a lab screen of more than 1,400 ML-designed cassava Rubisco activase variants. Several stayed active about 8°C above wild type. The ML was a semi-supervised variational autoencoder trained on measured ATPase data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595521/",
+            "title": "Synthetic Manihot esculenta Rubisco activase proteins with increased thermotolerance identified via machine learning"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "Advanced genetic tools could help boost crop yields and feed billions more people.",
+          "verdict": null,
+          "about": {
+            "title": "Supercharged Photosynthesis",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-009"
+        },
+        {
+          "year": 2023,
+          "statement": "Genetically modifying crops with upgrades could dramatically increase yields without needing to increase the other resources required for cultivation.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Upgrading Photosynthesis",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-054"
+        },
+        {
+          "year": 2024,
+          "statement": "Genetically modifying crops with upgrades could dramatically increase crop yields without needing to increase the other resources required for cultivation.",
+          "verdict": null,
+          "about": {
+            "title": "Upgrading Photosynthesis",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-219"
+        }
+      ]
+    },
+    "tech:agri-food-blockchain-f7419eeb-347b-478f-b8d4-30d9a5426c8d": {
+      "level": 8,
+      "explainer": "agri-food-blockchain",
+      "explainer_text": {
+        "headline": "Each step in a food's journey is sealed to the step before, so a later edit shows.",
+        "caption": "Participants share the record without relying on a single authority, which gives them a trail for tracing contaminated or mislabelled food."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Growers, processors, carriers and retailers add records to a common ledger as each lot of food changes hands or form. Every entry is cryptographically sealed to the one before, so a later edit shows. Temperature sensors and location trackers can supply data automatically, and a QR code can link a package to its history.",
+        "The record serves to trace contaminated lots and to check claims about origin, organic farming or unbroken refrigeration, without relying on a single record keeper. However, the ledger cannot tell whether an entry matched the physical food when someone or something recorded it."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2016",
+          "event": "Feng Tian published a design for an agri-food supply chain traceability system for China built on RFID and blockchain.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cdecker.github.io/btcresearch/2016/tian2016agri.html",
+            "title": "An agri-food supply chain traceability system for China based on RFID & blockchain technology"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-01",
+          "event": "Provenance ran a six-month blockchain pilot that traced yellowfin and skipjack tuna from fishermen in Maluku to export, with real fishermen registering catches by SMS and Indonesian companies taking part.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
+            "title": "Tracking tuna on the blockchain"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10-08",
+          "event": "IBM launched Food Trust as a commercial blockchain network. Carrefour signed to use it, and Nestle, Dole, Tyson, Kroger, Unilever and Walmart agreed to use it. Modules are sold by subscription.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.theblock.co/post/1351/ibm-launches-food-tracking-blockchain-after-18-months-of-testing",
+            "title": "IBM launches food tracking blockchain after 18 months of testing"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
+          "verdict": "faded",
+          "about": {
+            "title": "Improved Food Provenance Validation",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
+        }
+      ]
+    },
+    "tech:swarm-based-pollinator-drones-e3302aa9-7a4c-4f4e-ad50-9381cdc9cb39": {
+      "level": 4,
+      "explainer": "swarm-based-pollinator-drones",
+      "explainer_text": {
+        "headline": "A micro-drone stands in for a bee, carrying pollen from flower to flower on adhesive fibres or gel.",
+        "caption": "Computer vision identifies flower maturity, and initial trials show potential for better fruit set, especially in adverse weather."
+      },
+      "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Dependencies.",
+        "Each micro-drone in a pollinating swarm picks up pollen on adhesive fibers or a coated gel and transfers it to other flowers. Computer vision, run on small local processors, identifies which blooms are ready and tracks visits. Software manages the flight paths so the drones cover the crop without colliding.",
+        "The swarm is meant to pollinate crops where natural pollinators are scarce, rented bees are hard to get or biosecurity limits their use. Tiny airframes can hold only little energy, and their contact with delicate flowers must be gentle."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2011-05-09",
+          "event": "Berman, Kumar and Nagpal (Harvard, RoboBees project) published a control design for swarms of robotic bees applied to commercial (blueberry) pollination at ICRA 2011. It is a model and design study.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/ICRA.2011.5980440",
+            "title": "Design of control policies for spatially inhomogeneous robot swarms with application to commercial pollination"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2017-02-09",
+          "event": "AIST (Miyako) flew remote-controlled micro-drones carrying gel-coated horsehair over Japanese lilies. The drones moved pollen between flowers and started seed production.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sciencedaily.com/releases/2017/02/170209133506.htm",
+            "title": "Researchers in Japan pollinate lilies with insect-sized drones"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2023-09",
+          "event": "Hiraguri et al. put an AI flower classifier, autonomous flight and positioning, and contact pollination together in one small drone for greenhouse tomatoes. They tested it in a pollination experiment (IEEE Access 11, 10.1109/ACCESS.2023.3312151).",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1109/ACCESS.2023.3312151",
+            "title": "Autonomous Drone-Based Pollination System Using AI Classifier to Replace Bees for Greenhouse Tomato Cultivation"
           }
         }
       ],
       "forecasts": [
         {
           "year": 2014,
-          "statement": "Products and services using Air & soil sensors are generally available around 2015",
-          "verdict": "hit",
+          "statement": "Products and services using Robotic farm swarms are generally available around 2027",
+          "verdict": null,
           "about": {
-            "title": "Air & soil sensors",
+            "title": "Robotic farm swarms",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-034"
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-037"
         }
       ]
     },
@@ -6510,6 +6847,8 @@
         "caption": "In irrigation, water goes where the soil data shows a need, which can reduce resource use."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 27% of all U.S. farms and ranches.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Soil probes read moisture, while drones and satellites image the crops. Collars, ear tags and stomach boluses track each animal's activity, temperature or rumination, its cycle of chewing cud. Radio or satellite links send these readings to software, which flags dry ground, stressed plants or an animal departing from its normal pattern.",
         "Farmers use the results to put water or spray only where needed and to catch illness before visible signs, instead of treating a whole field or herd alike. Field sensors and wearables are limited by battery life and need a working link to report."
       ],
@@ -6618,485 +6957,11 @@
         }
       ]
     },
-    "tech:genomic-selection-tools-6ffe082e-11f0-47c6-b59e-988720ea6dfd": {
-      "level": 9,
-      "explainer": "genomic-selection-tools",
-      "explainer_text": {
-        "headline": "A model trained on nursery records predicts a crop's traits directly from its DNA.",
-        "caption": "Breeders use the estimates to choose crosses, shortening selection cycles while aiming to keep genetic diversity."
-      },
-      "description": [
-        "A genomic selection model learns from two kinds of records: DNA markers read from plants, and the traits those plants showed in breeding nurseries. Given the DNA of a new plant, it estimates that plant's value as a parent for traits such as disease resistance or drought tolerance.",
-        "Breeders use the estimates to plan crosses and combine several wanted traits in fewer years than traditional selection needs. The estimates can also help them keep genetic diversity in a crop while they improve it."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1918",
-          "event": "Ronald Fisher set out the infinitesimal model: variation in a quantitative trait comes from a very large number of genes, each with a very small effect. This is the principle behind summing genome-wide marker effects.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Infinitesimal_model",
-            "title": "Infinitesimal model"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2001-04",
-          "event": "Meuwissen, Hayes and Goddard proposed genomic selection: estimating all marker effects from a dense genome-wide marker map to predict total genetic value, shown by simulation only, for animal and plant breeding.",
-          "confidence": "high",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1461589",
-            "title": "Prediction of total genetic value using genome-wide dense marker maps"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-10",
-          "event": "Crossa et al. showed on real CIMMYT data (599 wheat lines, 300 maize lines) that marker-based models predict unobserved line performance better than pedigree-only models.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2954475",
-            "title": "Prediction of Genetic Values of Quantitative Traits in Plant Breeding Using Pedigree and Molecular Markers"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2012-04-16",
-          "event": "Heffner, Jannink and Sorrells tested genomic selection against marker-assisted and phenotypic selection on 374 advanced winter wheat breeding lines across 13 agronomic traits, with predictions checked against field observations. Genomic selection was more accurate than marker-assisted selection.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ars.usda.gov/news-events/news/research-news/2012/a-new-approach-to-molecular-plant-breeding/",
-            "title": "A new approach to molecular plant breeding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013",
-          "event": "The CIMMYT Global Wheat Program started using genomic selection as a routine breeding tool.",
-          "confidence": "high",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10085763",
-            "title": "CIMMYT Global Wheat Program genomic selection review"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-01-16",
-          "event": "Syngenta licensed NRGene's GenoMAGIC, a cloud analytics platform for crop molecular breeding and genomic selection, on a non-exclusive multi-year basis.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.biospace.com/syngenta-and-nrgene-expand-collaboration-as-syngenta-signs-long-term-licensing-of-genomagic",
-            "title": "Syngenta and NRGene Expand Collaboration as Syngenta Signs Long-Term Licensing of GenoMAGIC"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2021",
-          "event": "A comparative review reports genomic selection as a routine application in several breeding organizations: KWS across all field crops (thousands of analyses a year) and CIMMYT maize and wheat. It also reports dairy breeding in several countries.",
-          "confidence": "low",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8640095/",
-            "title": "A Comparison of the Adoption of Genomic Selection Across Different Breeding Institutions"
-          }
-        }
-      ]
-    },
-    "tech:photosynthesis-optimization-ai-3f7cd31e-f2fe-4608-9741-ad77c9e09330": {
-      "level": 3,
-      "explainer": "photosynthesis-optimization-ai",
-      "explainer_text": {
-        "headline": "AI redesigns plant enzymes so that crops can turn more sunlight into biomass.",
-        "caption": "Models screen mutations for stability before lab testing, with early promise in tobacco and higher crop yields still the goal."
-      },
-      "description": [
-        "Protein folding models, graph neural networks and quantum chemistry solvers screen possible mutations in enzymes such as Rubisco, which captures carbon dioxide during photosynthesis. The models predict which variants stay stable and work better. Researchers then build the chosen designs and test them in the lab or in plants.",
-        "The aim is crops that grow more on the same farmland, by searching far more variants than lab work alone can test. Its limit lies in how mutations interact: changes that help on their own often fail when combined, and models predict such combinations poorly."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2007-10",
-          "event": "Illinois team (Zhu, de Sturler, Long) ran an evolutionary algorithm on a dynamic model of C3 carbon metabolism. Moving enzyme investment to more Rubisco, SBPase and aldolase raised the simulated photosynthetic rate. Simulation only.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2048738",
-            "title": "Optimizing the distribution of resources between enzymes of carbon metabolism can dramatically increase photosynthetic rate: a numerical simulation using an evolutionary algorithm"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2022-09",
-          "event": "Newcastle University team published Gaussian process models that predict plant Rubisco kinetics from RbcL sequence. They proposed the tool to screen Rubisco species for crop engineering. Computational only, no redesigned enzyme.",
-          "confidence": "medium",
-          "source": {
-            "url": "http://www.ncl.ac.uk/nes/news/news-items/machine-learning/",
-            "title": "Machine learning (Newcastle University School of Natural and Environmental Sciences news)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2025-10-24",
-          "event": "Evozyne (Chicago) and Lancaster University published a lab screen of more than 1,400 ML-designed cassava Rubisco activase variants. Several stayed active about 8°C above wild type. The ML was a semi-supervised variational autoencoder trained on measured ATPase data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595521/",
-            "title": "Synthetic Manihot esculenta Rubisco activase proteins with increased thermotolerance identified via machine learning"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "Advanced genetic tools could help boost crop yields and feed billions more people.",
-          "verdict": null,
-          "about": {
-            "title": "Supercharged Photosynthesis",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-009"
-        },
-        {
-          "year": 2023,
-          "statement": "Genetically modifying crops with upgrades could dramatically increase yields without needing to increase the other resources required for cultivation.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Upgrading Photosynthesis",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-054"
-        },
-        {
-          "year": 2024,
-          "statement": "Genetically modifying crops with upgrades could dramatically increase crop yields without needing to increase the other resources required for cultivation.",
-          "verdict": null,
-          "about": {
-            "title": "Upgrading Photosynthesis",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-219"
-        }
-      ]
-    },
-    "tech:swarm-based-pollinator-drones-e3302aa9-7a4c-4f4e-ad50-9381cdc9cb39": {
-      "level": 4,
-      "explainer": "swarm-based-pollinator-drones",
-      "explainer_text": {
-        "headline": "A micro-drone stands in for a bee, carrying pollen from flower to flower on adhesive fibres or gel.",
-        "caption": "Computer vision identifies flower maturity, and initial trials show potential for better fruit set, especially in adverse weather."
-      },
-      "description": [
-        "Each micro-drone in a pollinating swarm picks up pollen on adhesive fibers or a coated gel and transfers it to other flowers. Computer vision, run on small local processors, identifies which blooms are ready and tracks visits. Software manages the flight paths so the drones cover the crop without colliding.",
-        "The swarm is meant to pollinate crops where natural pollinators are scarce, rented bees are hard to get or biosecurity limits their use. Tiny airframes can hold only little energy, and their contact with delicate flowers must be gentle."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2011-05-09",
-          "event": "Berman, Kumar and Nagpal (Harvard, RoboBees project) published a control design for swarms of robotic bees applied to commercial (blueberry) pollination at ICRA 2011. It is a model and design study.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1109/ICRA.2011.5980440",
-            "title": "Design of control policies for spatially inhomogeneous robot swarms with application to commercial pollination"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2017-02-09",
-          "event": "AIST (Miyako) flew remote-controlled micro-drones carrying gel-coated horsehair over Japanese lilies. The drones moved pollen between flowers and started seed production.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sciencedaily.com/releases/2017/02/170209133506.htm",
-            "title": "Researchers in Japan pollinate lilies with insect-sized drones"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2023-09",
-          "event": "Hiraguri et al. put an AI flower classifier, autonomous flight and positioning, and contact pollination together in one small drone for greenhouse tomatoes. They tested it in a pollination experiment (IEEE Access 11, 10.1109/ACCESS.2023.3312151).",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1109/ACCESS.2023.3312151",
-            "title": "Autonomous Drone-Based Pollination System Using AI Classifier to Replace Bees for Greenhouse Tomato Cultivation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Robotic farm swarms are generally available around 2027",
-          "verdict": null,
-          "about": {
-            "title": "Robotic farm swarms",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-037"
-        }
-      ]
-    },
-    "tech:no-till-farming-71cd0b31-6a0e-4146-b67f-e612f50f79d1": {
-      "level": 9,
-      "description": [
-        "A no-till seeder opens a narrow slot, places seed and fertilizer, and leaves the rest of the soil undisturbed. Residues stay on top as a cover that reduces erosion, lets more water soak in and holds nutrients. Conservation agriculture pairs this method with permanent soil cover and crop rotation or diversification.",
-        "Farmers use it to protect soil and water while growing crops without the disturbance of plowing. Giving up the plow can make weeds harder to control, especially when fields lack crop rotation and lasting cover."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1944",
-          "event": "Purdue University began the first experiments planting row crops in uncultivated soil.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
-            "title": "Getting Seeds in the Ground: Urgent Business"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1961",
-          "event": "Kentucky farmers, including Harry Young, toured the working no-till plots at the University of Illinois Dixon Springs center and learned the method there.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.mgcafe.uky.edu/article/no-tillage-agriculture-legacy-born-kentucky",
-            "title": "No-tillage agriculture: A legacy born in Kentucky"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1962",
-          "event": "Farmer Harry Young Jr. no-tilled about 0.7 acre of corn on the family farm near Herndon, Kentucky, with a home-built planter.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2019/02/15/till-pioneer-modern-day-high-tech",
-            "title": "A Family Tradition"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1966",
-          "event": "Allis-Chalmers released its two-row No-Til planter, described as the first commercially available and successful no-till planter.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
-            "title": "Getting Seeds in the Ground: Urgent Business"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "1999",
-          "event": "No-till was in routine use worldwide, on about 45 million hectares in 1999.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/No-till_farming",
-            "title": "No-till farming"
-          }
-        }
-      ]
-    },
-    "tech:agri-food-blockchain-f7419eeb-347b-478f-b8d4-30d9a5426c8d": {
-      "level": 8,
-      "explainer": "agri-food-blockchain",
-      "explainer_text": {
-        "headline": "Each step in a food's journey is sealed to the step before, so a later edit shows.",
-        "caption": "Participants share the record without relying on a single authority, which gives them a trail for tracing contaminated or mislabelled food."
-      },
-      "description": [
-        "Growers, processors, carriers and retailers add records to a common ledger as each lot of food changes hands or form. Every entry is cryptographically sealed to the one before, so a later edit shows. Temperature sensors and location trackers can supply data automatically, and a QR code can link a package to its history.",
-        "The record serves to trace contaminated lots and to check claims about origin, organic farming or unbroken refrigeration, without relying on a single record keeper. However, the ledger cannot tell whether an entry matched the physical food when someone or something recorded it."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2016",
-          "event": "Feng Tian published a design for an agri-food supply chain traceability system for China built on RFID and blockchain.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cdecker.github.io/btcresearch/2016/tian2016agri.html",
-            "title": "An agri-food supply chain traceability system for China based on RFID & blockchain technology"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-01",
-          "event": "Provenance ran a six-month blockchain pilot that traced yellowfin and skipjack tuna from fishermen in Maluku to export, with real fishermen registering catches by SMS and Indonesian companies taking part.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
-            "title": "Tracking tuna on the blockchain"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10-08",
-          "event": "IBM launched Food Trust as a commercial blockchain network. Carrefour signed to use it, and Nestle, Dole, Tyson, Kroger, Unilever and Walmart agreed to use it. Modules are sold by subscription.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.theblock.co/post/1351/ibm-launches-food-tracking-blockchain-after-18-months-of-testing",
-            "title": "IBM launches food tracking blockchain after 18 months of testing"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
-          "verdict": "faded",
-          "about": {
-            "title": "Improved Food Provenance Validation",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
-        }
-      ]
-    },
-    "tech:methane-reducing-feed-additives-d858fc85-961f-46bb-b762-d45f2d0ef0b1": {
-      "level": 9,
-      "description": [
-        "Microbes in the rumen, the first stomach, produce methane as they break down feed, and the animal releases it mostly by burping. The additives go into the ration and interfere with this process. One compound, 3-nitrooxypropanol, blocks an enzyme that forms methane. Red seaweed of the genus Asparagopsis, which contains bromoform, offers another route.",
-        "These additives aim to cut a major source of farm greenhouse gas without shrinking the herd. Because they work through feed, grazing animals are harder to dose than animals given a prepared ration."
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "A food supplement that significantly reduces the amount of methane that cattle belch is now available in dozens of countries.",
-          "verdict": "miss",
-          "about": {
-            "title": "Cattle burping remedies",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2025-004"
-        }
-      ]
-    },
-    "tech:precision-agriculture-automation-0c35d694-4b29-49e4-9826-03c62e96e443": {
-      "level": 7,
-      "explainer": "precision-agriculture-automation",
-      "explainer_text": {
-        "headline": "Sensors read each plant, and robots treat only where it is needed.",
-        "caption": "Targeted application wastes less pesticide than spraying every plant the same way."
-      },
-      "description": [
-        "Cameras, soil-moisture sensors and aerial or satellite images show how crops and soil differ across a field. Software, often using machine learning, reads these signals to find weeds, pests or disease and decide what each spot needs. Tractors, sprayers and irrigation equipment then treat that spot, with satellite positioning guiding the vehicles.",
-        "The purpose is to put water and chemicals only where they are needed, rather than spreading them evenly over the whole field. Automated machines also take over repetitive and physically demanding work."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1974",
-          "event": "Texas A&M team reported a red/near-infrared band ratio from ERTS-1 data that correlated with above-ground green biomass, the reflectance principle behind plant sensing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19740022614",
-            "title": "Monitoring vegetation systems in the Great Plains with ERTS"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1988-06",
-          "event": "Western Australia Department of Agriculture patent priority for a controller that switches individual boom spray heads on or off from red and near-infrared reflectance, spraying only green weeds.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US5144767",
-            "title": "US5144767A - Controller for agricultural sprays"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1990-10",
-          "event": "University of Florida researchers published a prototype citrus-picking robot that used real-time colour machine vision to servo onto a targeted fruit, with a summary of its field trial performance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/robotica/article/robotic-picking-of-citrus/C84664DD820503C31CE4158C1FD03E44",
-            "title": "Robotic picking of citrus"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Silsoe Research Institute publicly demonstrated its vision-guided autonomous vehicle spot spraying individual cauliflower plants.",
-          "confidence": "high",
-          "source": {
-            "url": "https://silsoeresearch.org.uk/plant-husbandry/nick-tillett.html",
-            "title": "Nick Tillett, plant husbandry"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013-07-14",
-          "event": "Blue River Technology engineers tested the Lettuce Bot plant-by-plant thinner in a Salinas Valley lettuce field for Tanimura & Antle, which hired it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cbsnews.com/sanfrancisco/news/robot-farming",
-            "title": "Robot farming (CBS San Francisco)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Precision agriculture are generally available around 2023",
-          "verdict": "hit",
-          "about": {
-            "title": "Precision agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-038"
-        },
-        {
-          "year": 2014,
-          "statement": "Products and services using Agricultural robots are generally available around 2021",
-          "verdict": "hit",
-          "about": {
-            "title": "Agricultural robots",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
-        },
-        {
-          "year": 2019,
-          "statement": "Precision Agriculture",
-          "verdict": "persisted",
-          "about": {
-            "title": "Precision agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-222"
-        },
-        {
-          "year": 2020,
-          "statement": "Using sensors, algorithms, and optimization analytics, farmers can now quantify the progress of every single crop—down to a single cherry tomato hanging on a particular vine.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Precision agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-244"
-        },
-        {
-          "year": 2021,
-          "statement": "Precision agriculture promises to increase crop yields and profitability, while reducing the costs of watering, fertilizing, and treating crops for pests.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Precision agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-482"
-        },
-        {
-          "year": 2022,
-          "statement": "Precision agriculture promises to increase crop yields and profitability, while reducing the costs of watering, fertilizing, and treating crops for pests.",
-          "verdict": "faded",
-          "about": {
-            "title": "Precision agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-508"
-        }
-      ]
-    },
     "tech:gene-edited-crops-crispr-5632777c-6772-4c20-bf80-ced2ad7fbcbc": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction.",
         "In CRISPR-Cas editing, a guide sequence leads a cutting enzyme to a chosen site in the plant's genome. The cell then repairs the cut, and that repair can switch a gene off or change it. Some edits add or delete a single DNA letter without foreign genes, while others insert whole genes.",
         "Breeders use these edits to change a specific trait, such as how pungent mustard greens taste. The limit is precision: the enzyme can also cut at unintended sites, and those stray changes are hard to check."
       ],
@@ -7215,6 +7080,466 @@
         }
       ]
     },
+    "tech:industrial-digital-twins-bfc78f3b-9f27-48bf-ba8a-c7563ad1e080": {
+      "level": 9,
+      "explainer": "industrial-digital-twins",
+      "explainer_text": {
+        "headline": "A live physics model of the plant tries a change before the real plant does.",
+        "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
+      },
+      "description": [
+        "It is fully proven, and it is in mainstream use: 29% of global manufacturing companies.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
+        "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2012-04-16",
+          "event": "NASA Langley and the US Air Force Office of Scientific Research publish the Digital Twin paradigm for future vehicles: ultra-high fidelity simulation joined with the vehicle's health data. A design study, no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20120008178",
+            "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014",
+          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1155/2014/439278",
+            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2015-09-01",
+          "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1115/1.4030795",
+            "title": "Isogeometric Fatigue Damage Prediction in Large-Scale Composite Structures Driven by Dynamic Sensor Data"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-11-15",
+          "event": "GE expanded Predix and described digital twins of industrial assets running on it. BP's Plant Operations Advisor already ran on a Gulf of Mexico platform, and Exelon signed an enterprise software licence.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ge.com/news/press-releases/ge-expands-predix-platform-advance-industrial-internet-opportunities-customers",
+            "title": "GE expands Predix platform to advance industrial internet opportunities for customers"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-15",
+          "event": "ANSYS released Twin Builder with Ansys 19.1, a commercial product to build, validate and deploy simulation-based digital twins of industrial assets.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ansys.synopsys.com/news-center/press-releases/05-15-18-ansys-releases-19-1-update",
+            "title": "ANSYS Releases 19.1 Update"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-11-15",
+          "event": "Azure Digital Twins reached general availability, with Doosan wind farms and Ansys Twin Builder integration. With GE Predix and Siemens, several suppliers sell twin platforms. IoT Analytics (2023): 29% of manufacturers have implemented twin strategies.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iot-analytics.com/digital-twin-market-analyzing-growth-emerging-trends/",
+            "title": "Digital twin market: Analyzing growth and emerging trends"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Digital twins are virtual representations of real-world environments, products or assets, used for a host of purposes.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Twins and Cognitive Twins in the Enterprise",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-005"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:industrial-digital-twins-11c49cff-325f-4dbb-9f34-5ebc5d73c95b": {
+      "level": 9,
+      "explainer": "industrial-digital-twins",
+      "explainer_text": {
+        "headline": "A live physics model of the plant tries a change before the real plant does.",
+        "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
+      },
+      "description": [
+        "It is fully proven, and it is in mainstream use: 29% of global manufacturing companies.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
+        "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2012-04-16",
+          "event": "NASA Langley and the US Air Force Office of Scientific Research publish the Digital Twin paradigm for future vehicles: ultra-high fidelity simulation joined with the vehicle's health data. A design study, no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20120008178",
+            "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014",
+          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1155/2014/439278",
+            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2015-09-01",
+          "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1115/1.4030795",
+            "title": "Isogeometric Fatigue Damage Prediction in Large-Scale Composite Structures Driven by Dynamic Sensor Data"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-11-15",
+          "event": "GE expanded Predix and described digital twins of industrial assets running on it. BP's Plant Operations Advisor already ran on a Gulf of Mexico platform, and Exelon signed an enterprise software licence.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ge.com/news/press-releases/ge-expands-predix-platform-advance-industrial-internet-opportunities-customers",
+            "title": "GE expands Predix platform to advance industrial internet opportunities for customers"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-15",
+          "event": "ANSYS released Twin Builder with Ansys 19.1, a commercial product to build, validate and deploy simulation-based digital twins of industrial assets.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ansys.synopsys.com/news-center/press-releases/05-15-18-ansys-releases-19-1-update",
+            "title": "ANSYS Releases 19.1 Update"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-11-15",
+          "event": "Azure Digital Twins reached general availability, with Doosan wind farms and Ansys Twin Builder integration. With GE Predix and Siemens, several suppliers sell twin platforms. IoT Analytics (2023): 29% of manufacturers have implemented twin strategies.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iot-analytics.com/digital-twin-market-analyzing-growth-emerging-trends/",
+            "title": "Digital twin market: Analyzing growth and emerging trends"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Digital twins are virtual representations of real-world environments, products or assets, used for a host of purposes.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Twins and Cognitive Twins in the Enterprise",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-005"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:precision-agriculture-automation-0c35d694-4b29-49e4-9826-03c62e96e443": {
+      "level": 8,
+      "explainer": "precision-agriculture-automation",
+      "explainer_text": {
+        "headline": "Sensors read each plant, and robots treat only where it is needed.",
+        "caption": "Targeted application wastes less pesticide than spraying every plant the same way."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use in the United States: 27% of U.S. farms and ranches.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "Cameras, soil-moisture sensors and aerial or satellite images show how crops and soil differ across a field. Software, often using machine learning, reads these signals to find weeds, pests or disease and decide what each spot needs. Tractors, sprayers and irrigation equipment then treat that spot, with satellite positioning guiding the vehicles.",
+        "The purpose is to put water and chemicals only where they are needed, rather than spreading them evenly over the whole field. Automated machines also take over repetitive and physically demanding work."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1974",
+          "event": "Texas A&M team reported a red/near-infrared band ratio from ERTS-1 data that correlated with above-ground green biomass, the reflectance principle behind plant sensing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19740022614",
+            "title": "Monitoring vegetation systems in the Great Plains with ERTS"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1988-06",
+          "event": "Western Australia Department of Agriculture patent priority for a controller that switches individual boom spray heads on or off from red and near-infrared reflectance, spraying only green weeds.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5144767",
+            "title": "US5144767A - Controller for agricultural sprays"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1990-10",
+          "event": "University of Florida researchers published a prototype citrus-picking robot that used real-time colour machine vision to servo onto a targeted fruit, with a summary of its field trial performance.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/robotica/article/robotic-picking-of-citrus/C84664DD820503C31CE4158C1FD03E44",
+            "title": "Robotic picking of citrus"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Silsoe Research Institute publicly demonstrated its vision-guided autonomous vehicle spot spraying individual cauliflower plants.",
+          "confidence": "high",
+          "source": {
+            "url": "https://silsoeresearch.org.uk/plant-husbandry/nick-tillett.html",
+            "title": "Nick Tillett, plant husbandry"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2013-07-14",
+          "event": "Blue River Technology engineers tested the Lettuce Bot plant-by-plant thinner in a Salinas Valley lettuce field for Tanimura & Antle, which hired it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cbsnews.com/sanfrancisco/news/robot-farming",
+            "title": "Robot farming (CBS San Francisco)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-03-02",
+          "event": "John Deere introduced See & Spray Select, a factory-equipped camera-based spot-spraying option for its 400 and 600 Series sprayers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://sprayers101.com/see-spray-select/",
+            "title": null
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Precision agriculture are generally available around 2023",
+          "verdict": "hit",
+          "about": {
+            "title": "Precision agriculture",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-038"
+        },
+        {
+          "year": 2014,
+          "statement": "Products and services using Agricultural robots are generally available around 2021",
+          "verdict": "hit",
+          "about": {
+            "title": "Agricultural robots",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+        },
+        {
+          "year": 2019,
+          "statement": "Precision Agriculture",
+          "verdict": "persisted",
+          "about": {
+            "title": "Precision agriculture",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-222"
+        },
+        {
+          "year": 2020,
+          "statement": "Using sensors, algorithms, and optimization analytics, farmers can now quantify the progress of every single crop—down to a single cherry tomato hanging on a particular vine.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Precision agriculture",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-244"
+        },
+        {
+          "year": 2021,
+          "statement": "Precision agriculture promises to increase crop yields and profitability, while reducing the costs of watering, fertilizing, and treating crops for pests.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Precision agriculture",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-482"
+        },
+        {
+          "year": 2022,
+          "statement": "Precision agriculture promises to increase crop yields and profitability, while reducing the costs of watering, fertilizing, and treating crops for pests.",
+          "verdict": "faded",
+          "about": {
+            "title": "Precision agriculture",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-508"
+        }
+      ]
+    },
+    "tech:genomic-selection-tools-6ffe082e-11f0-47c6-b59e-988720ea6dfd": {
+      "level": 9,
+      "explainer": "genomic-selection-tools",
+      "explainer_text": {
+        "headline": "A model trained on nursery records predicts a crop's traits directly from its DNA.",
+        "caption": "Breeders use the estimates to choose crosses, shortening selection cycles while aiming to keep genetic diversity."
+      },
+      "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
+        "A genomic selection model learns from two kinds of records: DNA markers read from plants, and the traits those plants showed in breeding nurseries. Given the DNA of a new plant, it estimates that plant's value as a parent for traits such as disease resistance or drought tolerance.",
+        "Breeders use the estimates to plan crosses and combine several wanted traits in fewer years than traditional selection needs. The estimates can also help them keep genetic diversity in a crop while they improve it."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1918",
+          "event": "Ronald Fisher set out the infinitesimal model: variation in a quantitative trait comes from a very large number of genes, each with a very small effect. This is the principle behind summing genome-wide marker effects.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Infinitesimal_model",
+            "title": "Infinitesimal model"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2001-04",
+          "event": "Meuwissen, Hayes and Goddard proposed genomic selection: estimating all marker effects from a dense genome-wide marker map to predict total genetic value, shown by simulation only, for animal and plant breeding.",
+          "confidence": "high",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1461589",
+            "title": "Prediction of total genetic value using genome-wide dense marker maps"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010-10",
+          "event": "Crossa et al. showed on real CIMMYT data (599 wheat lines, 300 maize lines) that marker-based models predict unobserved line performance better than pedigree-only models.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2954475",
+            "title": "Prediction of Genetic Values of Quantitative Traits in Plant Breeding Using Pedigree and Molecular Markers"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-04-16",
+          "event": "Heffner, Jannink and Sorrells tested genomic selection against marker-assisted and phenotypic selection on 374 advanced winter wheat breeding lines across 13 agronomic traits, with predictions checked against field observations. Genomic selection was more accurate than marker-assisted selection.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ars.usda.gov/news-events/news/research-news/2012/a-new-approach-to-molecular-plant-breeding/",
+            "title": "A new approach to molecular plant breeding"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2013",
+          "event": "The CIMMYT Global Wheat Program started using genomic selection as a routine breeding tool.",
+          "confidence": "high",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10085763",
+            "title": "CIMMYT Global Wheat Program genomic selection review"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-01-16",
+          "event": "Syngenta licensed NRGene's GenoMAGIC, a cloud analytics platform for crop molecular breeding and genomic selection, on a non-exclusive multi-year basis.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.biospace.com/syngenta-and-nrgene-expand-collaboration-as-syngenta-signs-long-term-licensing-of-genomagic",
+            "title": "Syngenta and NRGene Expand Collaboration as Syngenta Signs Long-Term Licensing of GenoMAGIC"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2021",
+          "event": "A comparative review reports genomic selection as a routine application in several breeding organizations: KWS across all field crops (thousands of analyses a year) and CIMMYT maize and wheat. It also reports dairy breeding in several countries.",
+          "confidence": "low",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8640095/",
+            "title": "A Comparison of the Adoption of Genomic Selection Across Different Breeding Institutions"
+          }
+        }
+      ]
+    },
     "tech:autonomous-last-mile-delivery-a158d245-0739-493a-a43f-81dd7c27905f": {
       "level": 8,
       "explainer": "autonomous-last-mile-delivery",
@@ -7223,6 +7548,8 @@
         "caption": "They can operate continuously and lower the cost of each delivery, though safety certification and public acceptance remain constraints."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and laser-based distance sensors let each delivery vehicle map its surroundings in real time. Path-planning software then picks a route, steers around obstacles and adjusts as conditions change. Ground robots travel at walking pace and carry the order in a locked compartment, while drones fly it above the traffic.",
         "The aim is to deliver orders without a paid driver for each trip, around the clock and within minutes from a nearby depot. Each kind has a built-in trade-off: a ground robot is slow, and a drone can lift only a small load."
       ],
@@ -7381,447 +7708,54 @@
         }
       ]
     },
-    "tech:industrial-digital-twins-bfc78f3b-9f27-48bf-ba8a-c7563ad1e080": {
+    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
       "level": 9,
-      "explainer": "industrial-digital-twins",
-      "explainer_text": {
-        "headline": "A live physics model of the plant tries a change before the real plant does.",
-        "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
-      },
       "description": [
-        "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
-        "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2012-04-16",
-          "event": "NASA Langley and the US Air Force Office of Scientific Research publish the Digital Twin paradigm for future vehicles: ultra-high fidelity simulation joined with the vehicle's health data. A design study, no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20120008178",
-            "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-09-01",
-          "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1115/1.4030795",
-            "title": "Isogeometric Fatigue Damage Prediction in Large-Scale Composite Structures Driven by Dynamic Sensor Data"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-11-15",
-          "event": "GE expanded Predix and described digital twins of industrial assets running on it. BP's Plant Operations Advisor already ran on a Gulf of Mexico platform, and Exelon signed an enterprise software licence.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ge.com/news/press-releases/ge-expands-predix-platform-advance-industrial-internet-opportunities-customers",
-            "title": "GE expands Predix platform to advance industrial internet opportunities for customers"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-15",
-          "event": "ANSYS released Twin Builder with Ansys 19.1, a commercial product to build, validate and deploy simulation-based digital twins of industrial assets.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ansys.synopsys.com/news-center/press-releases/05-15-18-ansys-releases-19-1-update",
-            "title": "ANSYS Releases 19.1 Update"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-11-15",
-          "event": "Azure Digital Twins reached general availability, with Doosan wind farms and Ansys Twin Builder integration. With GE Predix and Siemens, several suppliers sell twin platforms. IoT Analytics (2023): 29% of manufacturers have implemented twin strategies.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iot-analytics.com/digital-twin-market-analyzing-growth-emerging-trends/",
-            "title": "Digital twin market: Analyzing growth and emerging trends"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Digital twins are virtual representations of real-world environments, products or assets, used for a host of purposes.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Twins and Cognitive Twins in the Enterprise",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-005"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
-    "tech:industrial-digital-twins-11c49cff-325f-4dbb-9f34-5ebc5d73c95b": {
-      "level": 9,
-      "explainer": "industrial-digital-twins",
-      "explainer_text": {
-        "headline": "A live physics model of the plant tries a change before the real plant does.",
-        "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
-      },
-      "description": [
-        "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
-        "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2012-04-16",
-          "event": "NASA Langley and the US Air Force Office of Scientific Research publish the Digital Twin paradigm for future vehicles: ultra-high fidelity simulation joined with the vehicle's health data. A design study, no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20120008178",
-            "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-09-01",
-          "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1115/1.4030795",
-            "title": "Isogeometric Fatigue Damage Prediction in Large-Scale Composite Structures Driven by Dynamic Sensor Data"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-11-15",
-          "event": "GE expanded Predix and described digital twins of industrial assets running on it. BP's Plant Operations Advisor already ran on a Gulf of Mexico platform, and Exelon signed an enterprise software licence.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ge.com/news/press-releases/ge-expands-predix-platform-advance-industrial-internet-opportunities-customers",
-            "title": "GE expands Predix platform to advance industrial internet opportunities for customers"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-15",
-          "event": "ANSYS released Twin Builder with Ansys 19.1, a commercial product to build, validate and deploy simulation-based digital twins of industrial assets.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ansys.synopsys.com/news-center/press-releases/05-15-18-ansys-releases-19-1-update",
-            "title": "ANSYS Releases 19.1 Update"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-11-15",
-          "event": "Azure Digital Twins reached general availability, with Doosan wind farms and Ansys Twin Builder integration. With GE Predix and Siemens, several suppliers sell twin platforms. IoT Analytics (2023): 29% of manufacturers have implemented twin strategies.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iot-analytics.com/digital-twin-market-analyzing-growth-emerging-trends/",
-            "title": "Digital twin market: Analyzing growth and emerging trends"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Digital twins are virtual representations of real-world environments, products or assets, used for a host of purposes.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Twins and Cognitive Twins in the Enterprise",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-005"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
-    "tech:blockchain-provenance-ledgers-122a8aa3-1e6f-41f2-82f9-c5bb6c0a6aaa": {
-      "level": 8,
-      "explainer": "blockchain-provenance-ledgers",
-      "explainer_text": {
-        "headline": "Each record carries a cryptographic fingerprint of the one before it, so a later edit shows.",
-        "caption": "The parties sharing the ledger can check a product's history, though the data still has to be captured accurately in the first place."
-      },
-      "description": [
-        "Each product gets a unique digital identifier that links to entries in a blockchain ledger shared by several parties. Its movements and changes in condition are added as records. Each record carries a cryptographic fingerprint of the one before it, so a later edit shows.",
-        "The ledger lets those parties check a product's origin and chain of custody without relying on an intermediary, which helps expose counterfeits and fraud. Its limit is the point of entry: protecting a record from later edits does not show that it was accurate when captured."
+        "It is fully proven, and it is the standard choice: 85% of Brazilian soybean cultivated area.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "An inoculant delivers a selected strain of rhizobia in peat, liquid or freeze-dried form, usually on the seed at sowing. The bacteria settle in nodules on the legume's roots. There they convert nitrogen from the air into compounds the plant can use, and the plant feeds them in return.",
+        "Inoculation can replace much of the mineral nitrogen fertilizer a legume crop would otherwise need. Its limit is the partnership itself: each strain must match its legume, and cereals such as maize and wheat do not form these nodules."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "2012-03-27",
-          "event": "Yoni Assia proposed 'colored bitcoin': marking bitcoins on the blockchain to represent and track external assets. Rosenfeld's white paper followed on 2012-12-04.",
-          "confidence": "medium",
+          "reached_on": "1838",
+          "event": "Boussingault's 1837-1838 experiments led to the suggestion that legumes may take nitrogen from the atmosphere.",
+          "confidence": "low",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Colored_Coins",
-            "title": "Colored Coins"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2014-12-08",
-          "event": "Filing Cabinet LLC filed a patent application (inventor Patrick Feeney) on verifying goods by blockchain: a code on each product holds an address, transactions to it record custody transfers, and a scan checks authenticity.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US20160098723A1/en",
-            "title": "US20160098723A1 - System and method for block-chain verification of goods"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015-03-13",
-          "event": "Block Verify, a London startup with a blockchain anti-counterfeiting system, was reported to be testing it in pilot programmes with a Swiss pharmaceutical company with a UK presence and a London beauty company.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cointelegraph.com/news/block-verify-uses-blockchains-to-end-counterfeiting-and-make-world-more-honest",
-            "title": "Block Verify Uses Blockchains to End Counterfeiting and 'Make World More Honest'"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-06",
-          "event": "Everledger had about 280,000 diamonds digitized and embedded in a blockchain, with 850,000 more in process, four London insurers signed up and the major certificate houses joined.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2015/06/29/everledger/amp/",
-            "title": "Everledger Is Using Blockchain To Combat Fraud, Starting With Diamonds"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10-08",
-          "event": "IBM made IBM Food Trust, a Hyperledger Fabric blockchain food traceability network, generally available as a commercial service after about 18 months of testing, with paid SaaS modules and Carrefour joining.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.supplychaindive.com/news/IBM-Food-Trust-SaaS-available-Carrefour/539065",
-            "title": "IBM Food Trust SaaS available, Carrefour joins"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
-          "verdict": "faded",
-          "about": {
-            "title": "Improved Food Provenance Validation",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
-        }
-      ]
-    },
-    "tech:precision-biological-production-d9fb940a-1f5e-4ca1-8296-f6b9941bab12": {
-      "level": 8,
-      "explainer": "precision-fermentation",
-      "explainer_text": {
-        "headline": "Engineered microbes work as cell factories that each make one target molecule from sugar.",
-        "caption": "The molecule is filtered out of the tank and purified, so a dairy or egg protein comes without the animal."
-      },
-      "description": [
-        "Precision fermentation starts by engineering a bacterium, yeast or fungus so that it makes one chosen molecule from sugar. The microbes grow in a tank called a bioreactor, which controls temperature, acidity, nutrients and oxygen. Filtering and other purification steps then separate the molecule from the microbes and the liquid.",
-        "The method supplies ingredients such as dairy and egg proteins without the animal, and drugs such as insulin. Traditional fermentation relies on what microbes do naturally, while this method redesigns their chemistry around a single product."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1973-11",
-          "event": "Cohen, Chang, Boyer and Helling reported that plasmids built in vitro and put into E. coli work as biologically functional replicons, the basic principle behind engineering microbes with foreign genes.",
-          "confidence": "high",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/",
-            "title": "Construction of biologically functional bacterial plasmids in vitro"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1974-11-04",
-          "event": "Cohen and Boyer filed the patent application (priority 1974-11-04) that describes making foreign genes express in microbes to produce proteins and enzymes for commercial use. Granted 1980-12-02 as US 4,237,224.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4237224",
-            "title": "US4237224A - Process for producing biologically functional molecular chimeras"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5225935",
+            "title": null
           }
         },
         {
           "level": 3,
-          "reached_on": "1982-10",
-          "event": "Nishimori et al. built an E. coli expression plasmid (lacUV5 promoter) that expresses calf prochymosin cDNA, the first lab expression of an animal food-enzyme gene in a microbe.",
-          "confidence": "medium",
+          "reached_on": "1886-09-20",
+          "event": "Hellriegel reported experiments showing that legumes with root nodules, induced by a soil microbe, take nitrogen from the air. Nodules formed in unsterilized soil and not in sterilized soil.",
+          "confidence": "high",
           "source": {
-            "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nishimori+Gene+1982+prochymosin+Escherichia+coli+expression",
-            "title": "Expression of cloned calf prochymosin gene sequence in Escherichia coli. Gene 1982;19(3):337-44"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1985",
-          "event": "Cheddar cheese made side by side with E. coli recombinant chymosin and standard rennet, using three starters. Cheesemaking, yield, composition and ripening matched.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/abs/cheddar-cheesemaking-with-recombinant-calf-chymosin-synthesized-in-escherichia-coli/1F3DF90501FB1DBD4AB95CDE55949ADC",
-            "title": "Cheddar cheesemaking with recombinant calf chymosin synthesized in Escherichia coli"
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
+            "title": "Hermann Hellriegel - Scientist of the Day"
           }
         },
         {
           "level": 5,
-          "reached_on": "1989-08",
-          "event": "Cheddar made in parallel trials with the commercial yeast-made chymosin (Gist-Brocades Chymosin 610, K. lactis) and standard rennet. A taste panel could not tell the cheeses apart up to 12 months.",
-          "confidence": "low",
+          "reached_on": "1887",
+          "event": "Salfeld tested inoculation with soil from legume fields on reclaimed peat and sandy land, with lupins, serradella, clover and beans, at the Bremen Moor Culture Experiment Station.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/comparison-of-cheddar-cheese-made-with-a-recombinant-calf-chymosin-and-with-standard-calf-rennet/BE7880EC908E2EB60AFAB4C000D1E413",
-            "title": "Comparison of Cheddar cheese made with a recombinant calf chymosin and with standard calf rennet"
+            "url": "https://www.scielo.br/j/aesalq/a/hVBGPYPwrxDNNs6dd8bTRqt/?format=html&lang=pt&ilang=en",
+            "title": null
           }
         },
         {
           "level": 8,
-          "reached_on": "1990-03",
-          "event": "FDA issued its first regulation for a recombinant-DNA food ingredient: fermentation-produced chymosin (Pfizer, E. coli) was allowed in food with GRAS status, and the product went on sale.",
-          "confidence": "medium",
+          "reached_on": "1896-02",
+          "event": "Nitragin, Nobbe and Hiltner's pure-culture legume inoculant, was commercialized by February 1896. Farbwerke Meister Lucius & Brüning of Höchst made it and sold it in bottles.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.vrg.org/blog/2012/08/21/microbial-rennets-and-fermentation-produced-chymosin-fpc-how-vegetarian-are-they/",
-            "title": "Microbial Rennets and Fermentation-Produced Chymosin (FPC): How Vegetarian Are They?"
+            "url": "https://www.soyinfocenter.com/books/210",
+            "title": "History of Research on Nitrogen Fixation in Soybeans (1887-2018)"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "Two California companies are offering innovative products: The Every Co. (formerly Clara Foods) serves creamy, lab-grown eggs, fish that never swam in water, and cow’s milk brewed from yeast.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Synthesized Dairy",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-472"
-        },
-        {
-          "year": 2022,
-          "statement": "Food technologists can use genome sequencing and gene editing as part of a precision fermentation process, which results in microbes engineered for specific purposes.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Precision Fermentation",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-473"
-        },
-        {
-          "year": 2023,
-          "statement": "Precision fermentation is an advanced version of a very old technology: brewing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Precision Fermentation",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-036"
-        },
-        {
-          "year": 2023,
-          "statement": "Soon, milk substitutes won’t require soy-based products, oats, or nuts.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Synthesized Dairy",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-038"
-        },
-        {
-          "year": 2024,
-          "statement": "Precision fermentation is an advanced version of a very old technology: brewing.",
-          "verdict": null,
-          "about": {
-            "title": "Precision Fermentation",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-217"
-        },
-        {
-          "year": 2025,
-          "statement": "A centuries-old brewing technology is getting an update that could transform food production.",
-          "verdict": null,
-          "about": {
-            "title": "Precision Fermentation",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-270"
         }
       ]
     },
@@ -7833,6 +7767,8 @@
         "caption": "The molecule is filtered out of the tank and purified, so a dairy or egg protein comes without the animal."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction.",
         "Precision fermentation starts by engineering a bacterium, yeast or fungus so that it makes one chosen molecule from sugar. The microbes grow in a tank called a bioreactor, which controls temperature, acidity, nutrients and oxygen. Filtering and other purification steps then separate the molecule from the microbes and the liquid.",
         "The method supplies ingredients such as dairy and egg proteins without the animal, and drugs such as insulin. Traditional fermentation relies on what microbes do naturally, while this method redesigns their chemistry around a single product."
       ],
@@ -7960,6 +7896,164 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-270"
         }
       ]
+    },
+    "tech:precision-biological-production-d9fb940a-1f5e-4ca1-8296-f6b9941bab12": {
+      "level": 8,
+      "explainer": "precision-fermentation",
+      "explainer_text": {
+        "headline": "Engineered microbes work as cell factories that each make one target molecule from sugar.",
+        "caption": "The molecule is filtered out of the tank and purified, so a dairy or egg protein comes without the animal."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction.",
+        "Precision fermentation starts by engineering a bacterium, yeast or fungus so that it makes one chosen molecule from sugar. The microbes grow in a tank called a bioreactor, which controls temperature, acidity, nutrients and oxygen. Filtering and other purification steps then separate the molecule from the microbes and the liquid.",
+        "The method supplies ingredients such as dairy and egg proteins without the animal, and drugs such as insulin. Traditional fermentation relies on what microbes do naturally, while this method redesigns their chemistry around a single product."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1973-11",
+          "event": "Cohen, Chang, Boyer and Helling reported that plasmids built in vitro and put into E. coli work as biologically functional replicons, the basic principle behind engineering microbes with foreign genes.",
+          "confidence": "high",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/",
+            "title": "Construction of biologically functional bacterial plasmids in vitro"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1974-11-04",
+          "event": "Cohen and Boyer filed the patent application (priority 1974-11-04) that describes making foreign genes express in microbes to produce proteins and enzymes for commercial use. Granted 1980-12-02 as US 4,237,224.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4237224",
+            "title": "US4237224A - Process for producing biologically functional molecular chimeras"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1982-10",
+          "event": "Nishimori et al. built an E. coli expression plasmid (lacUV5 promoter) that expresses calf prochymosin cDNA, the first lab expression of an animal food-enzyme gene in a microbe.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nishimori+Gene+1982+prochymosin+Escherichia+coli+expression",
+            "title": "Expression of cloned calf prochymosin gene sequence in Escherichia coli. Gene 1982;19(3):337-44"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1985",
+          "event": "Cheddar cheese made side by side with E. coli recombinant chymosin and standard rennet, using three starters. Cheesemaking, yield, composition and ripening matched.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/abs/cheddar-cheesemaking-with-recombinant-calf-chymosin-synthesized-in-escherichia-coli/1F3DF90501FB1DBD4AB95CDE55949ADC",
+            "title": "Cheddar cheesemaking with recombinant calf chymosin synthesized in Escherichia coli"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1989-08",
+          "event": "Cheddar made in parallel trials with the commercial yeast-made chymosin (Gist-Brocades Chymosin 610, K. lactis) and standard rennet. A taste panel could not tell the cheeses apart up to 12 months.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/comparison-of-cheddar-cheese-made-with-a-recombinant-calf-chymosin-and-with-standard-calf-rennet/BE7880EC908E2EB60AFAB4C000D1E413",
+            "title": "Comparison of Cheddar cheese made with a recombinant calf chymosin and with standard calf rennet"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1990-03",
+          "event": "FDA issued its first regulation for a recombinant-DNA food ingredient: fermentation-produced chymosin (Pfizer, E. coli) was allowed in food with GRAS status, and the product went on sale.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.vrg.org/blog/2012/08/21/microbial-rennets-and-fermentation-produced-chymosin-fpc-how-vegetarian-are-they/",
+            "title": "Microbial Rennets and Fermentation-Produced Chymosin (FPC): How Vegetarian Are They?"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Two California companies are offering innovative products: The Every Co. (formerly Clara Foods) serves creamy, lab-grown eggs, fish that never swam in water, and cow’s milk brewed from yeast.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthesized Dairy",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-472"
+        },
+        {
+          "year": 2022,
+          "statement": "Food technologists can use genome sequencing and gene editing as part of a precision fermentation process, which results in microbes engineered for specific purposes.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Precision Fermentation",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-473"
+        },
+        {
+          "year": 2023,
+          "statement": "Precision fermentation is an advanced version of a very old technology: brewing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Precision Fermentation",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-036"
+        },
+        {
+          "year": 2023,
+          "statement": "Soon, milk substitutes won’t require soy-based products, oats, or nuts.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Synthesized Dairy",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-038"
+        },
+        {
+          "year": 2024,
+          "statement": "Precision fermentation is an advanced version of a very old technology: brewing.",
+          "verdict": null,
+          "about": {
+            "title": "Precision Fermentation",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-217"
+        },
+        {
+          "year": 2025,
+          "statement": "A centuries-old brewing technology is getting an update that could transform food production.",
+          "verdict": null,
+          "about": {
+            "title": "Precision Fermentation",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-270"
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Farming in Brazil emits more greenhouse gas than in 2015, in the Netherlands and Denmark less.",
+    "line": "Greenhouse gases from farming",
+    "since": 2015,
+    "share": false,
+    "maps": {
+      "netherlands-foodtech": {
+        "from": 19.17,
+        "to": 17.73
+      },
+      "denmark-foodtech": {
+        "from": 12.78,
+        "to": 11.35
+      },
+      "brazil-foodtech": {
+        "from": 551.91,
+        "to": 626.71
+      }
     }
   }
 }
